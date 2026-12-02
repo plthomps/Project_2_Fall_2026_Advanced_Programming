@@ -52,7 +52,7 @@ Insert a labeled diagram showing user input → interface → Python processing 
 
 <img src="application_architecture.png"><br>
 
-*Replace the image above with your own diagram uploaded to the main directory, and use "<img src="filename.png">" to display the image. Use "<br>" commands to add line breaks.
+*Replace the image above with your own diagram uploaded to the main directory, and use img src="filename.png with gt and lt symbols to display the image. Use br commands to add line breaks.
 
 ### How the Application Works
 

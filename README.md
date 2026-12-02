@@ -48,9 +48,9 @@ List technologies **actually used** and explain their purposes. Remove unused ex
 
 ## 4. Application Architecture
 
-Insert a labeled diagram showing user input → interface → Python processing (functions/classes) → model, database, API, or external service → output and/or stored results. Identify which components you develop and how data moves.
+Insert a labeled diagram showing user input → interface → Python processing (functions/classes) → model, database, API, or external service → output and/or stored results. Identify which components you develop and how data moves.<br>
 
-![Application architecture](docs/architecture.png)
+<img src="application_architecture.png"><br>
 
 *Replace the image above with your own diagram saved at `docs/architecture.png`, or change the path to your diagram.*
 
